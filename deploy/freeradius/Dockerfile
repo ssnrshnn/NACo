@@ -1,6 +1,6 @@
 # NACo's FreeRADIUS: the stock image with a small, NACo-only configuration,
 # running as an unprivileged user. Certificates are mounted at runtime.
-FROM freeradius/freeradius-server:3.2.10-alpine@sha256:01b03eb6a699683727b0bd8ae34e6b9a7bf5a9716dccd4893535a678e27dfbe2
+FROM freeradius/freeradius-server:3.2.11-alpine@sha256:3573f5701d8e47d88016f2e306444f4e0b2860a09720a4f17f4cc068fe85c316
 
 RUN addgroup -S -g 1812 radius \
  && adduser -S -D -H -u 1812 -G radius -s /sbin/nologin radius \
